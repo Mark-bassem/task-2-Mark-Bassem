@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DecodeLabs | Project 2 - Responsive Web Layout</title>
+  <meta name="description" content="DecodeLabs Project 2 responsive webpage built with professional layout, responsive navigation, and mobile-first media queries." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="#home" aria-label="DecodeLabs homepage">
+        <span class="brand-mark">D</span>
+        <span class="brand-text">
+          <strong>DecodeLabs</strong>
+          <small>Frontend Training</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" id="navToggle">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="primary-nav">
+        <a href="#overview">Overview</a>
+        <a href="#requirements">Requirements</a>
+        <a href="#breakpoints">Breakpoints</a>
+        <a href="#footer">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Project 2 · Responsive Web Layout</span>
+          <h1>Build a polished webpage that looks great on every screen.</h1>
+          <p>
+            This milestone focuses on responsive navigation, fluid spacing, and clean alignment using pure CSS media queries.
+            The goal is simple: create a professional experience that adapts smoothly from desktop to mobile.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#requirements">View Requirements</a>
+            <a class="btn btn-secondary" href="#overview">See the Layout</a>
+          </div>
+          <ul class="hero-stats" aria-label="Project highlights">
+            <li>
+              <strong>100%</strong>
+              <span>Responsive</span>
+            </li>
+            <li>
+              <strong>3</strong>
+              <span>Core criteria</span>
+            </li>
+            <li>
+              <strong>1</strong>
+              <span>Professional workflow</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-card" aria-label="Project summary">
+          <div class="summary-badge">DecodeLabs</div>
+          <h2>Qualification Criteria</h2>
+          <p>
+            Complete Project 2 to unlock the next stage. Every section should feel intentional, balanced, and readable across viewports.
+          </p>
+          <div class="summary-list">
+            <div>
+              <span>Goal</span>
+              <strong>Responsive Web Layout</strong>
+            </div>
+            <div>
+              <span>Key Skill</span>
+              <strong>Media Queries & Layout</strong>
+            </div>
+            <div>
+              <span>Focus</span>
+              <strong>Spacing, alignment, navigation</strong>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="content-section" id="overview">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Overview</span>
+          <h2>A clean structure for real-world presentation.</h2>
+          <p>
+            The page is organized to reflect the training brief while keeping the UI modern, balanced, and easy to scan.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Responsive Navigation</h3>
+            <p>Desktop navigation stays visible, while mobile switches to a compact hamburger menu for better usability.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Proper Spacing</h3>
+            <p>Consistent gaps, readable typography, and strong hierarchy create a polished, professional feel.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Fluid Alignment</h3>
+            <p>Cards and sections reorganize gracefully at tablet and phone widths without losing balance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section section-alt" id="requirements">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Key Requirements</span>
+          <h2>Everything required by the brief is built in.</h2>
+        </div>
+
+        <div class="requirements-layout">
+          <div class="requirements-list">
+            <div class="requirement">
+              <span class="requirement-number">01</span>
+              <div>
+                <h3>Use CSS media queries</h3>
+                <p>Breakpoints reorganize the layout for tablets and mobile devices while preserving the structure.</p>
+              </div>
+            </div>
+            <div class="requirement">
+              <span class="requirement-number">02</span>
+              <div>
+                <h3>Responsive navigation</h3>
+                <p>The header transforms into a touch-friendly mobile menu with clear tap targets.</p>
+              </div>
+            </div>
+            <div class="requirement">
+              <span class="requirement-number">03</span>
+              <div>
+                <h3>Proper spacing and alignment</h3>
+                <p>Sections maintain visual rhythm and never feel cramped, even on narrower screens.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="note-panel">
+            <h3>Project 2 Outcome</h3>
+            <p>
+              This solution is designed like a portfolio-grade landing page, not a quick draft, so it stands out visually while still matching the assignment.
+            </p>
+            <ul>
+              <li>Bold hero section with strong contrast</li>
+              <li>Clear content hierarchy and readable blocks</li>
+              <li>Fully responsive across desktop, tablet, and mobile</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="breakpoints">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Breakpoints</span>
+          <h2>Designed to adapt, not collapse.</h2>
+        </div>
+
+        <div class="breakpoint-grid">
+          <article class="breakpoint-card">
+            <h3>Desktop</h3>
+            <p>Two-column hero, visible navigation, and spacious content cards.</p>
+          </article>
+          <article class="breakpoint-card">
+            <h3>Tablet</h3>
+            <p>Columns compress and spacing tightens for better readability.</p>
+          </article>
+          <article class="breakpoint-card">
+            <h3>Mobile</h3>
+            <p>Navigation becomes a drawer menu and all sections stack vertically.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>C O N C L U S I O N</h2>
+        <p>
+          The best way to master frontend development is through hands-on practice. This layout turns the brief into a clean, responsive presentation built for real devices.
+        </p>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Thank You</h3>
+        <ul>
+          <li>📞 +91 89330 06408</li>
+          <li>✉ decodelabs.tech@gmail.com</li>
+          <li>🌐 www.decodelabs.tech</li>
+          <li>📍 Greater Lucknow, India</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
